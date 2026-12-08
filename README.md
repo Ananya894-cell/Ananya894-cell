@@ -98,49 +98,43 @@ Working on a computer vision-based system that analyses dashcam videos to identi
 
 ## 📌 Other Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
 
-<h3>🔬 Generative Design 2D Algorithm</h3>
+## 🚀 Featured Projects
 
-Research project at IISc Bangalore involving 2D shape placement and geometric optimization.
+### 🔬 Generative Design 2D Algorithm | IISc Bangalore
 
-<strong>Technologies:</strong> Python, Shapely, SQLite, GENAI
+Research project focused on 2D geometric shape placement, layout generation and optimization.
 
-</td>
-<td width="50%" valign="top">
+**Technologies:** Python · Shapely · SQLite · Streamlit
 
-<h3>🌐 Full Stack Blog Platform</h3>
+[![View IISc Project](https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github)](https://github.com/I4I-DM-IISC/Opti_Source-Cut-Gen)
+
+---
+
+### 🎥 Dashcam Jolt Detection | TILT_UN_EVEN
+
+Computer vision-based system for analysing dashcam motion and identifying sudden jolts and tilt movements.
+
+**Technologies:** Python · OpenCV · Optical Flow · Visual Odometry · RANSAC
+
+[![View Project](https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github)](https://github.com/ananyaseekright/TILT_UN_EVEN)
+
+---
+
+### 🌐 Full Stack Blog Platform
 
 A dynamic blogging application with backend integration and database management.
 
-<strong>Technologies:</strong> Node.js, Express, MongoDB, EJS, React
+**Technologies:** Node.js · Express · MongoDB · EJS
 
-</td>
-</tr>
+---
 
-<tr>
-<td width="50%" valign="top">
-
-<h3>🖱️ Gesture-Controlled Virtual Mouse & Voice Assistant</h3>
+### 🖱️ Gesture-Controlled Virtual Mouse & Voice Assistant
 
 An integrated application combining hand gesture recognition and voice commands for hands-free computer interaction.
 
-<strong>Technologies:</strong> Python, Computer Vision, MERN
+**Technologies:** Python · Computer Vision · Voice Recognition
 
-</td>
-<td width="50%" valign="top">
-
-<h3>🎥 Dashcam Jolt Detection – TILT_UN_EVEN</h3>
-
-A computer vision-based system for analysing dashcam motion and identifying sudden jolts and tilt movements.
-
-<strong>Technologies:</strong> Python, OpenCV, Optical Flow, Visual Odometry, Machine learning
-
-</td>
-</tr>
-</table>
 
 
 ### 💡 Areas of Interest
