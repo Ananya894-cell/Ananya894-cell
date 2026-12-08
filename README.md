@@ -5,11 +5,12 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:00B4DB&height=200&section=header&text=ANANYA&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Developer%20%7C%20Computer%20Vision%20%7C%20Python&descAlignY=60&descSize=17" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Computer+Science+Engineer;Python+%26+SQL+Developer;Computer+Vision+Enthusiast;Exploring+Artificial+Intelligence+%26+ML;Building+Real+World+Projects" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Computer+Science+Engineer;Machine+Learning+%26+Computer+Vision+Engineer;AI+Enthusiast;Building+Intelligent+Solutions" />
+
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=Ananya894-cell&style=for-the-badge&color=blueviolet&label=PROFILE+VIEWS"/>
 
 </div>
 
@@ -96,8 +97,6 @@ Working on a computer vision-based system that analyses dashcam videos to identi
 ---
 
 
-## 📌 Other Projects
-
 
 ## 🚀 Featured Projects
 
@@ -107,7 +106,9 @@ Research project focused on 2D geometric shape placement, layout generation and 
 
 **Technologies:** Python · Shapely · SQLite · Streamlit
 
-[![View IISc Project](https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github)](https://github.com/I4I-DM-IISC/Opti_Source-Cut-Gen)
+<a href="https://github.com/I4I-DM-IISC/Opti_Source-Cut-Gen">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 ---
 
@@ -117,7 +118,9 @@ Computer vision-based system for analysing dashcam motion and identifying sudden
 
 **Technologies:** Python · OpenCV · Optical Flow · Visual Odometry · RANSAC
 
-[![View Project](https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github)](https://github.com/ananyaseekright/TILT_UN_EVEN)
+<a href="https://github.com/ananyaseekright/TILT_UN_EVEN">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 ---
 
@@ -125,7 +128,11 @@ Computer vision-based system for analysing dashcam motion and identifying sudden
 
 A dynamic blogging application with backend integration and database management.
 
-**Technologies:** Node.js · Express · MongoDB · EJS
+**Technologies:** Node.js · Express.js · MongoDB · EJS
+
+<a href="https://github.com/Ananya894-cell/Node-Js-blogs">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 ---
 
@@ -133,7 +140,11 @@ A dynamic blogging application with backend integration and database management.
 
 An integrated application combining hand gesture recognition and voice commands for hands-free computer interaction.
 
-**Technologies:** Python · Computer Vision · Voice Recognition
+**Technologies:** Python · Computer Vision · Gesture Recognition · Voice Recognition
+
+<a href="https://github.com/Ananya894-cell/Virtual-AI-Assistant">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 
 
