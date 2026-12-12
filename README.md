@@ -98,6 +98,7 @@ Working on a computer vision-based system that analyses dashcam videos to identi
 
 
 
+
 ## 🚀 Featured Projects
 
 ### 🔬 Generative Design 2D Algorithm | IISc Bangalore
@@ -106,7 +107,7 @@ Research project focused on 2D geometric shape placement, layout generation and 
 
 **Technologies:** Python · Shapely · SQLite · Streamlit
 
-<a href="https://github.com/I4I-DM-IISC/Opti_Source-Cut-Gen">
+<a href="https://github.com/Ananya894-cell/Generative-Design-2D-Algorithm">
 <img src="https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
